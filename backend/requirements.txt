@@ -1,0 +1,7 @@
+fastapi
+yfinance
+pandas
+redis
+celery
+psycopg
+pydantic
